@@ -11,6 +11,6 @@ Harmony has three major goals:
 * Runs as a background process that wakes every `n` minute  
 * _FIXME:_ Need a way to get the list of test cases
 * For every testcase, find the `JobID` of that test case, and check the status of the job
-    * `JobID` can be found in `<Application>/<Testcase>/Status/<TestID>/job_id.txt`
+    * `JobID` can be found in `App/<Application>/<Testcase>/Status/latest/job_id.txt`
     * if `JobID` does not exist, trigger `notification`
     * if the job is neither `Running` or `Pending`, check whether `job_status.txt` exists, otherwise trigger `notification`
