@@ -15,3 +15,7 @@ Harmony has three major goals:
     * if `JobID` does not exist, trigger `notification`
     * if the job is neither `Running` or `Pending`, check whether `job_status.txt` exists, otherwise trigger `notification`
     * _FIXME_: Need to deal with corner case of a testcase initially run from terminal
+
+## Infrastucture
+* `source rgt_environmental_variables.bash.x` should be done prior to starting Harmony session
+* We need to add a unique `SESSION_TAG` or something similar (or automatically generated in `rgt_environmental_variables.bash.x`)
