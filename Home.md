@@ -14,3 +14,4 @@ Harmony has three major goals:
     * `JobID` can be found in `App/<Application>/<Testcase>/Status/latest/job_id.txt`
     * if `JobID` does not exist, trigger `notification`
     * if the job is neither `Running` or `Pending`, check whether `job_status.txt` exists, otherwise trigger `notification`
+    * _FIXME_: Need to deal with corner case of a testcase initially run from terminal
