@@ -13,4 +13,4 @@ Harmony has three major goals:
 * For every testcase, find the `JobID` of that test case, and check the status of the job
     * `JobID` can be found in `<Application>/<Testcase>/Status/<TestID>/job_id.txt`
     * if `JobID` does not exist, trigger `notification`
-    * if the job is neither `Running` or `Pending`, trigger `notification`
+    * if the job is neither `Running` or `Pending`, check whether `job_status.txt` exists, otherwise trigger `notification`
