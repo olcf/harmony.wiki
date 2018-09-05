@@ -8,4 +8,7 @@ Harmony has three major goals:
 3. **Display** : Display job statuses, current pass rate, failures, etc on demand
 
 ## Monitor
-1. Need a way t
+* _FIXME:_ Need a way to get the list of test cases
+* For every testcase, find the `JobID` of that test case, and check the status of the job
+    * if the job is neither `Running` or `Pending`, trigger `notification`
+    * `JobID` can be found in `<Application>/<Testcase>/Status/<TestID>/job_id.txt`
